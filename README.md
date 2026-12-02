@@ -1,6 +1,12 @@
 # langchain_dashscope
 提供阿里云灵积模型的langchain集成。
 
+## dashscope 版本兼容
+
+依赖声明为 `dashscope>=1.14.1,<3.0`。dashscope 2.x 通过内置 `legacy_1x` 兼容层保留了本包使用的 1.x API 面（`dashscope.Generation`、`dashscope.TextEmbedding`），无需代码改动即可使用 2.x。
+已在 dashscope 2.1.4 上完成真实调用验证：`ChatDashScope` 非流式/流式、`DashScopeEmbeddings` 文档/查询向量全部通过。
+参见 [dashscope SDK 仓库](https://github.com/dashscope/dashscope-sdk-python)与 [1.x 迁移指南](https://dashscope.github.io/dashscope-sdk-python/zh/migration/)。
+
 ## 对话大模型可用的模型名称
 
   | 模型名 | 模型简介 | 模型输入输出限制 |
